@@ -2,7 +2,7 @@
 
 A fully themed **Arch Linux** Hyprland rice powered by [matugen](https://github.com/InioX/matugen) for automatic Material You color generation.
 
-![Arch Linux Setup]()
+![Arch Linux Setup](https://github.com/matrix-node/hyprland_dotfiles/blob/main/preview.png)
 
 ## The Story
 
